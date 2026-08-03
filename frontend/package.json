@@ -21,7 +21,7 @@
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "lucide-react": "0.487.0",
-    "react": "^19.2.4",
+    "react": "^19.2.8",
     "react-dom": "^19.2.4",
     "react-easy-crop": "^5.5.7",
     "react-router": "7.13.0",
@@ -33,7 +33,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "4.1.12",
     "@types/node": "^22.10.0",
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "4.7.0",
     "tailwindcss": "4.1.12",
