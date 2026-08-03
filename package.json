@@ -1,0 +1,19 @@
+{
+  "name": "swampmeet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack campus marketplace built with React, Express, Socket.IO, and MySQL.",
+  "engines": {
+    "node": ">=20",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "install:all": "npm ci --prefix backend && npm ci --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "test": "npm run test:ci --prefix backend",
+    "typecheck": "npm run typecheck --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "check": "npm run test && npm run typecheck && npm run build"
+  }
+}
